@@ -1,7 +1,7 @@
 ------------------------------------
 -- ��ʾ
--- ���ʹ������Lua�༭���߱༭���ĵ����뽫VisualTFT����д򿪵Ĵ��ļ��༭������ͼ�رգ�
--- ��ΪVisualTFT�����Զ����湦�ܣ���������޸�ʱ����ͬ����VisualTFT��༭��ͼ��
+-- ���ʹ������Lua�༭���߱༭���ĵ����뽫VisualTFT����д򿪵Ĵ��ļ��༭��������ͼ�رգ�
+-- ��ΪVisualTFT�����Զ����湦�ܣ���������޸�ʱ����ͬ����VisualTFT���༭��ͼ��
 -- VisualTFT��ʱ����ʱ����������޸ĵ����ݽ����ָ���
 --
 -- Attention
@@ -37,7 +37,7 @@ local backlightTextId = 5
 
 -- ��ʼ������
 function on_init()
-    start_timer(0, 200, 1, 1); -- 200ms��ʱ���ӳ٣��ӳٳ�ʼ���������⡣ֱ�Ӳ�������Ч����ѯ����ʼ���֧�֣�
+    start_timer(0, 200, 1, 1); -- 200ms��ʱ���ӳ٣��ӳٳ�ʼ���������⡣ֱ�Ӳ���������Ч����ѯ����ʼ���֧�֣�
     set_visiable(mainPage,reciveTimeDebugText,0); -- ��ʼ�����õ����ı����ɼ�
     set_visiable(mainPage,debugInfoText,0); -- ��ʼ�����õ����ı����ɼ�
 end
@@ -46,7 +46,7 @@ end
 function on_systick()
 end
 
--- ��ʱ����ʱ�ص������������õĶ�ʱ����ʱʱ��ִ�д˻ص��������timer_idΪ��Ӧ�Ķ�ʱ��ID
+-- ��ʱ����ʱ�ص������������õĶ�ʱ����ʱʱ��ִ�д˻ص���������timer_idΪ��Ӧ�Ķ�ʱ��ID
 function on_timer(timer_id)
     if timer_id == 0 then
         backLightVaule = read_flash(backLightFlashAddr, 1)

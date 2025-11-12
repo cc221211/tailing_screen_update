@@ -27,23 +27,23 @@
         <page name="关机黑屏" id="24" />
     </pages>
     <images>
-        <image id="0" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\网络断连\网络断连背景.jpg" effect_width="1024" effect_height="600" />
-        <image id="1" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\网络断连\微信.png" effect_width="30" effect_height="30" />
-        <image id="2" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\网络连接中\网络连接中界面.JPG" effect_width="1024" effect_height="600" />
-        <image id="3" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\网络连接中\微信.png" effect_width="30" effect_height="30" />
-        <image id="4" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\系统信息与系统设置\系统信息与系统设置界面.jpg" effect_width="1024" effect_height="600" />
+        <image id="0" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\网络断连\网络断连背景.jpg" effect_width="1024" effect_height="600" />
+        <image id="1" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\网络断连\微信.png" effect_width="30" effect_height="30" />
+        <image id="2" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\网络连接中\网络连接中界面.JPG" effect_width="1024" effect_height="600" />
+        <image id="3" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\网络连接中\微信.png" effect_width="30" effect_height="30" />
+        <image id="4" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\系统信息与系统设置\系统信息与系统设置界面.jpg" effect_width="1024" effect_height="600" />
         <image id="5" url="C:\Users\mid2503\AppData\Local\Temp\slider_2_2.png" effect_width="689" effect_height="65" />
         <image id="6" url="C:\Users\mid2503\AppData\Local\Temp\cursor_0_0.png" effect_width="24" effect_height="24" />
-        <image id="7" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\WIFI设置\WIFI设置界面.jpg" effect_width="1024" effect_height="600" />
-        <image id="8" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\MQTT设置\MQTT设置界面.jpg" effect_width="1024" effect_height="600" />
-        <image id="9" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\OTA设置\OTA设置界面.jpg" effect_width="1024" effect_height="600" />
-        <image id="10" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\OTA更新中\OTA更新中界面.jpg" effect_width="1024" effect_height="600" />
-        <image id="11" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\OTA升级失败\OTA升级失败界面.jpg" effect_width="1024" effect_height="600" />
-        <image id="12" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\black.jpg" effect_width="1024" effect_height="600" />
-        <image id="13" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\激光打刻\主界面.bmp" effect_width="1024" effect_height="600" />
-        <image id="14" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\NetworkStateIcon.icon" effect_width="35" effect_height="35" />
-        <image id="15" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\开机中界面\开机中.jpg" effect_width="1024" effect_height="600" />
-        <image id="16" url="d:\01.project\09.interrock_print\screenprojectbackup\laserengrave\Images\激光打刻\对话框界面.jpg" effect_width="1024" effect_height="600" />
+        <image id="7" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\WIFI设置\WIFI设置界面.jpg" effect_width="1024" effect_height="600" />
+        <image id="8" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\MQTT设置\MQTT设置界面.jpg" effect_width="1024" effect_height="600" />
+        <image id="9" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\OTA设置\OTA设置界面.jpg" effect_width="1024" effect_height="600" />
+        <image id="10" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\OTA更新中\OTA更新中界面.jpg" effect_width="1024" effect_height="600" />
+        <image id="11" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\OTA升级失败\OTA升级失败界面.jpg" effect_width="1024" effect_height="600" />
+        <image id="12" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\black.jpg" effect_width="1024" effect_height="600" />
+        <image id="13" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\激光打刻\主界面.bmp" effect_width="1024" effect_height="600" />
+        <image id="14" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\NetworkStateIcon.icon" effect_width="35" effect_height="35" />
+        <image id="15" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\开机中界面\开机中.jpg" effect_width="1024" effect_height="600" />
+        <image id="16" url="d:\01.project\09.tailing_screen_control\screenprojectbackup\laserengrave\Images\激光打刻\对话框界面.jpg" effect_width="1024" effect_height="600" />
     </images>
     <waves />
 </Resource>
